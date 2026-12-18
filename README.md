@@ -1,7 +1,7 @@
 # 🏦 Credit Risk Classification System
 
 ## 📌 Overview
-This project implements a production-ready machine learning pipeline to predict loan default risk using the German Credit dataset.  
+This project implements a portfolio machine learning prototype to predict loan default risk using the German Credit dataset.  
 The system is designed to prioritize **recall on high-risk applicants** to minimize financial loss.
 
 ---
@@ -12,7 +12,7 @@ The objective of this project is to:
 
 - Automatically classify loan applicants as low-risk or high-risk
 - Achieve ≥75% recall on defaulters
-- Provide a scalable and deployment-ready solution
+- Demonstrate a candidate model for further validation before deployment
 
 ---
 
@@ -111,4 +111,9 @@ Planned production setup:
 
 ---
 
-## 📂 Project Structure
+## Run the credit-risk notebooks
+
+1. Extract `T2_Project.zip`. The credit-risk notebooks are in `T2_Project_Urvit/Notebooks/`; the top-level `Model.ipynb` is a separate movie recommendation notebook.
+2. From the extracted `T2_Project_Urvit` directory, copy the bundled CSV next to the notebooks: `cp Data/german_credit_data.csv.csv Notebooks/`. The doubled extension is the archive's actual filename and matches the notebook code.
+3. Start Jupyter from the `Notebooks` directory and run the `EDA_Preprocessing`, `Model_Development`, and `Model_Evaluation` notebooks in that order. Install their imports in an isolated environment as needed.
+4. Treat the results as a portfolio experiment, not as a production lending decision or a claim of validated deployment performance.
